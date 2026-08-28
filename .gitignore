@@ -1,0 +1,7 @@
+# Mac
+.DS_Store
+
+# Workspace / eval outputs (keep evals but not run outputs)
+*-workspace/
+__pycache__/
+*.pyc
