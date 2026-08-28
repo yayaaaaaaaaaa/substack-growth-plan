@@ -1,0 +1,20 @@
+{
+  "skill_name": "substack-growth-plan",
+  "evals": [
+    {
+      "id": 0,
+      "prompt": "Hola, tengo un Substack que se llama 'Day Arévalo' donde escribo sobre IA y producto. Llevo 3 meses, tengo 2 suscriptores y he publicado 3 posts. Mi objetivo es que en 1 año pueda dar charlas y ser referente en el tema de PM en español. Ya publico los mismos posts en LinkedIn. ¿Cómo crezco?",
+      "expected_output": "A full personalized growth plan artifact with: Stage 0 classification, North Star = active subscribers tied to speaking goal, Metric Tree with 3 layers, 30-day plan starting with hero post and LinkedIn hook strategy fix, success metrics table, and weekly checklist. Should call out that publishing same content on LinkedIn is a problem."
+    },
+    {
+      "id": 1,
+      "prompt": "I have a Substack newsletter about product management in English. I've been publishing for 6 months, have 340 subscribers and a 38% open rate. I post weekly. My goal is to eventually charge for the newsletter and generate $2-3k/month in paid subscriptions. What should I measure and focus on?",
+      "expected_output": "Stage 1 classification, North Star = paid subscribers or MRR, Metric Tree focused on conversion rate from free to paid, open rate improvement, churn reduction. 30-day plan that includes a paid tier launch strategy, not just acquisition tactics."
+    },
+    {
+      "id": 2,
+      "prompt": "Tengo un newsletter de fintech en España, llevo 1 año publicando, tengo como 80 suscriptores pero nadie interactúa. Open rate del 45% pero cero respuestas y cero comentarios. No sé si el contenido no es bueno o qué está pasando.",
+      "expected_output": "Stage 1 classification. Recognize that 45% open rate is actually good — the problem is NOT content quality or open rate. The gap is engagement/community. North Star should shift toward replies+comments per issue. 30-day plan focused on asking questions, creating conversation, Substack Notes interaction, NOT on getting more subscribers."
+    }
+  ]
+}
